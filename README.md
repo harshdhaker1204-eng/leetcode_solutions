@@ -132,6 +132,7 @@
 | [0856-score-of-parentheses](https://github.com/harshdhaker1204-eng/leetcode_solutions/tree/main/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/harshdhaker1204-eng/leetcode_solutions/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/harshdhaker1204-eng/leetcode_solutions/tree/main/1021-remove-outermost-parentheses/) | Easy |
+| [1768-merge-strings-alternately](https://github.com/harshdhaker1204-eng/leetcode_solutions/tree/main/1768-merge-strings-alternately/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/harshdhaker1204-eng/leetcode_solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/harshdhaker1204-eng/leetcode_solutions/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/harshdhaker1204-eng/leetcode_solutions/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
@@ -215,6 +216,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/harshdhaker1204-eng/leetcode_solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0344-reverse-string](https://github.com/harshdhaker1204-eng/leetcode_solutions/tree/main/0344-reverse-string/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/harshdhaker1204-eng/leetcode_solutions/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
+| [1768-merge-strings-alternately](https://github.com/harshdhaker1204-eng/leetcode_solutions/tree/main/1768-merge-strings-alternately/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
