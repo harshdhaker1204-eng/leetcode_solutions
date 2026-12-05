@@ -78,6 +78,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/harshdhaker1204-eng/leetcode_solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/harshdhaker1204-eng/leetcode_solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/harshdhaker1204-eng/leetcode_solutions/tree/main/1631-path-with-minimum-effort/) | Medium |
+| [2239-find-closest-number-to-zero](https://github.com/harshdhaker1204-eng/leetcode_solutions/tree/main/2239-find-closest-number-to-zero/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/harshdhaker1204-eng/leetcode_solutions/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/harshdhaker1204-eng/leetcode_solutions/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3665-twisted-mirror-path-count](https://github.com/harshdhaker1204-eng/leetcode_solutions/tree/main/3665-twisted-mirror-path-count/) | Medium |
